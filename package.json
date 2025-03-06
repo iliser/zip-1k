@@ -1,0 +1,17 @@
+{
+  "name": "tinyzip",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@swc/cli": "^0.6.0",
+    "@swc/core": "^1.10.18",
+    "@types/bun": "latest"
+  },
+  "scripts": {
+    "test": "bun run test",
+    "build": "bun x swc ./src/zip.ts > ./dist/zip.min.js"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
