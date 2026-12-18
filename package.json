@@ -1,6 +1,7 @@
 {
   "name": "tinyzip",
   "module": "src/index.ts",
+  "types": "src/index.ts",
   "type": "module",
   "devDependencies": {
     "@swc/cli": "^0.6.0",
